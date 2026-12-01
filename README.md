@@ -30,7 +30,25 @@ Berdasarkan permasalahan tersebut, dibuat sebuah program Pengolahan Data Penguku
 
 **Flowchart** Analisis Data Pengukuran Arus Listrik
 1. Flowchart Menu Utama
+   
 <img width="4112" height="3288" alt="image" src="https://github.com/user-attachments/assets/ba1e58b9-2169-4887-8714-1d90303fcfc3" />
+
+2. Flowchart Menu Input dan Analisis Data Arus
+   
+<img width="3224" height="8836" alt="image" src="https://github.com/user-attachments/assets/78ddccff-d5df-4b72-b9bc-b6a0aebc1748" />
+
+3. Flowchart Menu Tampilkan Hasil Analisis
+
+<img width="2104" height="6248" alt="image" src="https://github.com/user-attachments/assets/001a137e-51ab-4789-99ab-8e2152071f39" />
+
+4. Flowchart Menu Informasi Program dan Menu Keluar
+
+<img width="1808" height="4420" alt="image" src="https://github.com/user-attachments/assets/4c38a231-95ae-4f85-b2a7-28bb6896af6a" />
+
+
+
+
+
 
 
 
